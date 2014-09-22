@@ -11,6 +11,7 @@ GLT_Autorifleman_Chdkz              |
 GLT_Engineer_Chdkz                  |
 GLT_Grenadier_Chdkz                 |
 GLT_Heavy_MG_Chdkz                  |
+GLT_Hunter_Chdkz                    |
 GLT_Marksman_Chdkz                  |
 GLT_Medic_Chdkz                     |
 GLT_Rifleman_AA_Chdkz               |
