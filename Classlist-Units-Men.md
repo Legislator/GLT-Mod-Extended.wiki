@@ -14,6 +14,7 @@ GLT_Heavy_MG_Chdkz                  |
 GLT_Hunter_Chdkz                    |
 GLT_Marksman_Chdkz                  |
 GLT_Medic_Chdkz                     |
+GLT_Officer_ChDkz                   |
 GLT_Rifleman_AA_Chdkz               |
 GLT_Rifleman_AT_Chdkz               |
 GLT_Rifleman_Exp_Chdkz              |
