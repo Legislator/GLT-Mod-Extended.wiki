@@ -1,0 +1,21 @@
+1.  [Uniforms CDF] (#uniforms-cdf)
+2.  [Uniforms ChDkz] (#uniforms-chdkz)
+
+Uniforms CDF
+------------
+Path to File: \glt_items_uniforms_cdf\
+
+cfgWeapons                          |                 
+----------                          |
+GLT_Uniform1_CDF                    |
+
+Uniforms Chdkz
+--------------
+Path to File: \glt_items_uniforms_chdkz\
+
+cfgWeapons                          |                 
+----------                          |
+GLT_Uniform1_Chdkz                  |
+GLT_Uniform2_Chdkz                  |
+GLT_Uniform3_Chdkz                  |
+GLT_Uniform4_Chdkz                  |
