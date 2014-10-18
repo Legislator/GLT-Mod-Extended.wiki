@@ -1,4 +1,13 @@
-1.  [Soldiers ChDkz] (#soldiers-chdkz)
+1.  [Soldiers CDF] (#soldiers-cdf)
+2.  [Soldiers ChDkz] (#soldiers-chdkz)
+
+Soldiers CDF
+------------
+Path to File: \glt_units_men_cdf\
+
+cfgVehicles                         |                 
+-----------                         |
+GLT_Rifleman1_CDF                   |
 
 Soldiers ChDkz
 -----------------
