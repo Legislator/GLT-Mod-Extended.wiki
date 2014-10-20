@@ -5,9 +5,11 @@ Headgear CDF
 ------------
 Path to File: \glt_items_headgear_cdf\
 
-cfgWeapons                        |                 
-----------                        |
-GLT_Helmet_CDF                    |
+cfgVehicles                   | cfgWeapons               
+-----------                   | ----------
+GLT_Item_Helmet_CDF_Obj       | GLT_Helmet_CDF
+GLT_Item_Helmet_MICH_CDF_Obj  | GLT_Helmet_MICH_CDF
+GLT_Item_Military_Cap_CDF_Obj | GLT_Military_Cap_CDF
 
 Headgear Chdkz
 --------------
