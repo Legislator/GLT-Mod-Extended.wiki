@@ -8,6 +8,7 @@ Path to File: \glt_items_uniforms_cdf\
 cfgWeapons                          |                 
 ----------                          |
 GLT_Uniform1_CDF                    |
+GLT_Uniform2_CDF                    |
 
 Uniforms Chdkz
 --------------
