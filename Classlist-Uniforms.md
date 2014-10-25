@@ -11,7 +11,9 @@ GLT_Uniform_Crew_CDF                |
 GLT_Uniform_Light_CDF               |
 GLT_Uniform_Militia_CDF             |
 GLT_Uniform_Officer_CDF             |
+GLT_Uniform_Pilot_CDF               |
 GLT_Uniform_Soldier_CDF             |
+GLT_Uniform_Soldier_MG_CDF          |
 
 Uniforms Chdkz
 --------------
