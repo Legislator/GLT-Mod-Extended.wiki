@@ -10,16 +10,25 @@ cfgVehicles                         |
 GLT_Autorifleman_CDF                |
 GLT_Commander_CDF                   |
 GLT_Crew_CDF                        |
+GLT_Engineer_CDF                    |
 GLT_Grenadier_CDF                   |
+GLT_Heavy_MG_CDF                    |
 GLT_Helicrew_CDF                    |
 GLT_Helipilot_CDF                   |
+GLT_Marksman_CDF                    |
+GLT_Medic_CDF                       |
 GLT_Militia_CDF                     |
 GLT_Officer_CDF                     |
 GLT_Pilot_CDF                       |
 GLT_Rifleman1_CDF                   |
 GLT_Rifleman2_CDF                   |
 GLT_Rifleman3_CDF                   |
+GLT_Rifleman_AA_CDF                 |
+GLT_Rifleman_AT_CDF                 |
+GLT_Rifleman_LAT_CDF                |
 GLT_Rifleman_Light_CDF              |
+GLT_Squadleader_CDF                 |
+GLT_Teamleader_CDF                  |
 
 Soldiers ChDkz
 -----------------
