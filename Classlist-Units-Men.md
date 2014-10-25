@@ -7,7 +7,14 @@ Path to File: \glt_units_men_cdf\
 
 cfgVehicles                         |                 
 -----------                         |
+GLT_Commander_CDF                   |
+GLT_Crew_CDF                        |
+GLT_Militia_CDF                     |
+GLT_Officer_CDF                     |
 GLT_Rifleman1_CDF                   |
+GLT_Rifleman2_CDF                   |
+GLT_Rifleman3_CDF                   |
+GLT_Rifleman_Light_CDF              |
 
 Soldiers ChDkz
 -----------------
