@@ -1,5 +1,15 @@
 Side   | Faction           | main group    | group  
 ----   | -------           | ----------    | -----
+West   | CDF               | Infantry      | GLT_CDF_InfSentry
+West   | CDF               | Infantry      | GLT_CDF_InfSquad
+West   | CDF               | Infantry      | GLT_CDF_InfSquad_Weapons
+West   | CDF               | Infantry      | GLT_CDF_InfTeam
+West   | CDF               | Infantry      | GLT_CDF_InfTeam_AA
+West   | CDF               | Infantry      | GLT_CDF_InfTeam_AT
+West   | CDF               | Infantry      | GLT_CDF_SniperTeam
+
+Side   | Faction           | main group    | group  
+----   | -------           | ----------    | -----
 East   | Chdkz             | Infantry      | GLT_Chdkz_InfSentry
 East   | Chdkz             | Infantry      | GLT_Chdkz_InfSquad
 East   | Chdkz             | Infantry      | GLT_Chdkz_InfTeam_AA
