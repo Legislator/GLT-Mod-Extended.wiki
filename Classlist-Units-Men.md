@@ -27,6 +27,9 @@ GLT_Rifleman_AA_CDF                 |
 GLT_Rifleman_AT_CDF                 |
 GLT_Rifleman_LAT_CDF                |
 GLT_Rifleman_Light_CDF              |
+GLT_Sniper_CDF                      |
+GLT_Sniper_Heavy_CDF                |
+GLT_Spotter_CDF                     |
 GLT_Squadleader_CDF                 |
 GLT_Teamleader_CDF                  |
 
