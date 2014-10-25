@@ -8,6 +8,7 @@ Path to File: \glt_items_uniforms_cdf\
 cfgWeapons                          |                 
 ----------                          |
 GLT_Uniform_Crew_CDF                |
+GLT_Uniform_Ghillie_CDF             |
 GLT_Uniform_Light_CDF               |
 GLT_Uniform_Militia_CDF             |
 GLT_Uniform_Officer_CDF             |
