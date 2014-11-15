@@ -41,6 +41,7 @@ cfgVehicles                         |
 -----------                         |
 GLT_Ammobearer_Chdkz                |
 GLT_Autorifleman_Chdkz              |
+GLT_Crew_ChDkz
 GLT_Engineer_Chdkz                  |
 GLT_Grenadier_Chdkz                 |
 GLT_Heavy_MG_Chdkz                  |
