@@ -45,6 +45,7 @@ GLT_Crew_ChDkz
 GLT_Engineer_Chdkz                  |
 GLT_Grenadier_Chdkz                 |
 GLT_Heavy_MG_Chdkz                  |
+GLT_Helipilot_Chdkz                 |
 GLT_Hunter_Chdkz                    |
 GLT_Marksman_Chdkz                  |
 GLT_Medic_Chdkz                     |
