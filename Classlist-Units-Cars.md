@@ -37,3 +37,5 @@ GLT_Oshkosh_JLTV_HMG_Winter         |
 GLT_Oshkosh_JLTV_Medic_Winter       |
 GLT_Oshkosh_JLTV_Winter             |
 GLT_Quadbike_Winter                 |
+GLT_UGV_RCWS_Winter                 |
+GLT_UGV_Winter                      |
