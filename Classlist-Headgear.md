@@ -1,5 +1,6 @@
 1.  [Headgear CDF] (#headgear-cdf)
 2.  [Headgear ChDkz] (#headgear-chdkz)
+3.  [Headgear GLT Flecktarn Winter] (#headgear-glt-flecktarn-winter)
 
 Headgear CDF
 ------------
@@ -22,3 +23,15 @@ cfgVehicles                       | cfgWeapons
 -----------                       | ----------                            
 GLT_Item_Beret_Black_ChDkz_Obj    | GLT_Beret_Black_ChDkz     
 GLT_Item_Cap_Patrol_ChDkz_Obj     | GLT_Cap_Patrol_ChDkz
+
+Headgear GLT Flecktarn Winter
+-----------------------------
+Path to File: \glt_items_headgear_glt_winter\
+
+cfgVehicles                       | cfgWeapons         
+-----------                       | ----------   
+-                                 | GLT_Combat_Helmet_Grass_Winter  
+-                                 | GLT_Combat_Helmet_Winter
+-                                 | GLT_Helmet_Crew_Winter
+-                                 | GLT_Helmet_Light_Winter 
+-                                 | GLT_Helmet_MICH_Winter
