@@ -1,5 +1,6 @@
 1.  [Uniforms CDF] (#uniforms-cdf)
 2.  [Uniforms ChDkz] (#uniforms-chdkz)
+3.  [Uniforms GLT Flecktarn Winter] (#uniforms-glt-flecktarn-winter)
 
 Uniforms CDF
 ------------
@@ -26,3 +27,12 @@ GLT_Uniform1_Chdkz                  |
 GLT_Uniform2_Chdkz                  |
 GLT_Uniform3_Chdkz                  |
 GLT_Uniform4_Chdkz                  |
+
+Uniforms GLT Flecktarn Winter
+-----------------------------
+Path to File: \glt_items_uniforms_glt_winter\
+
+cfgWeapons                          |                 
+----------                          |
+GLT_Uniform_Combat_Winter           |
+GLT_Uniform_Combat_Winter2          |
