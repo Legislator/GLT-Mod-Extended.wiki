@@ -1,5 +1,6 @@
 1.  [Backpacks CDF] (#backpacks-cdf)
 2.  [Backpacks ChDkz] (#backpacks-chdkz)
+3.  [Backpacks GLT KSK Winter] (#backpacks-glt-ksk-winter)
 
 Backpacks CDF
 -------------
@@ -34,3 +35,18 @@ GLT_Backpack_Exp_ChDkz          |
 GLT_Backpack_LAT_ChDkz          |
 GLT_Backpack_Medic_ChDkz        |
 GLT_Backpack_MG_ChDkz           |
+
+Backpacks GLT KSK Winter
+------------------------
+Path to File: \glt_items_backpacks_glt_ksk_winter\
+
+cfgVehicles                              |
+-----------                              |
+GLT_Backpack_Parachute_KSK_Winter               |
+GLT_Bergen_KSK_Winter                           |
+GLT_Bergen_KSK_AA_Winter                        |
+GLT_Bergen_KSK_AT_Winter                        |
+GLT_Bergen_KSK_Engineer_Winter                  |
+GLT_Bergen_KSK_Exp_Winter                       |
+GLT_Bergen_KSK_Medic_Winter                     |
+GLT_Bergen_KSK_Sniper_Winter                    |
