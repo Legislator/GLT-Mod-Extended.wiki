@@ -30,6 +30,8 @@ Path to File: \glt_items_headgear_glt_winter\
 
 cfgVehicles                       | cfgWeapons         
 -----------                       | ----------   
+-                                 | GLT_Booniehat_Winter
+-                                 | GLT_Cap_Patrol_Winter
 -                                 | GLT_Combat_Helmet_Grass_Winter  
 -                                 | GLT_Combat_Helmet_Winter
 -                                 | GLT_Helmet_Crew_Winter
