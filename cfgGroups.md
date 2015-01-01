@@ -19,6 +19,8 @@ West   | GLT_W             | Motorized     | GLT_MotInf_AT_W
 West   | GLT_W             | Motorized     | GLT_MotInf_MGTeam_W
 West   | GLT_W             | Motorized     | GLT_MotInf_Team_W
 West   | GLT_W             | SpecOps       | GLT_ParaSquad_Weapons_W
+West   | GLT_W             | SpecOps       | GLT_Team_KSK_W
+West   | GLT_W             | SpecOps       | GLT_Team_KSK_Weapons_W
 West   | GLT_W             | Support       | GLT_Support_CLS_W
 West   | GLT_W             | Support       | GLT_Support_ENG_W
 West   | GLT_W             | Support       | GLT_Support_EOD_W
