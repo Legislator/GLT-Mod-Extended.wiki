@@ -1,5 +1,6 @@
 1.  [Soldiers CDF] (#soldiers-cdf)
 2.  [Soldiers ChDkz] (#soldiers-chdkz)
+3.  [Soldier GLT Winter] (#soldiers-glt-winter)
 
 Soldiers CDF
 ------------
@@ -62,3 +63,39 @@ GLT_Sniper_Chdkz                    |
 GLT_Spotter_Chdkz                   |
 GLT_Squadleader_Chdkz               |
 GLT_Teamleader_Chdkz                |
+
+Soldiers GLT Winter
+-------------------
+Path to File: \glt_units_men_glt_winter\
+
+cfgVehicles                         |                 
+-----------                         |
+GLT_Assist_AAA_Winter                  |
+GLT_Assist_AAT_Winter                  |
+GLT_Assist_Autorifleman_Winter         |
+GLT_Autorifleman_Winter                |
+GLT_Crew__Winter                       |
+GLT_Engineer_Winter                    |
+GLT_Grenadier_Winter                   |
+GLT_Marksman_Winter                    |
+GLT_Medic_Winter                       |
+GLT_Officer_Winter                     |
+GLT_Paratrooper_Autorifleman_Winter    |
+GLT_Paratrooper_Engineer_Winter        |
+GLT_Paratrooper_Grenadier_Winter       |
+GLT_Paratrooper_Medic_Winter           |
+GLT_Paratrooper_Rifleman_AA_Winter     |
+GLT_Paratrooper_Rifleman_AT_Winter     |
+GLT_Paratrooper_Rifleman_Exp_Winter    |
+GLT_Paratrooper_Rifleman_LAT_Winter    |
+GLT_Paratrooper_Marksman_Winter        |
+GLT_Paratrooper_Rifleman_Winter        |
+GLT_Paratrooper_Squadleader_Winter     |
+GLT_Paratrooper_Teamleader_Winter      |
+GLT_Rifleman_Winter                    |
+GLT_Rifleman_AA_Winter                 |
+GLT_Rifleman_AT_Winter                 |
+GLT_Rifleman_LAT_Winter                |
+GLT_Squadleader_Winter                 |
+GLT_Teamleader_Winter                  |
+GLT_UAV_Operator_Winter                |
