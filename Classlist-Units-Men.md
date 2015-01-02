@@ -77,6 +77,8 @@ GLT_Autorifleman_Winter                |
 GLT_Crew__Winter                       |
 GLT_Engineer_Winter                    |
 GLT_Grenadier_Winter                   |
+GLT_Helicrew_Winter                    |
+GLT_Helipilot_Winter                   |
 GLT_Marksman_Winter                    |
 GLT_Medic_Winter                       |
 GLT_Officer_Winter                     |
@@ -92,6 +94,7 @@ GLT_Paratrooper_Marksman_Winter        |
 GLT_Paratrooper_Rifleman_Winter        |
 GLT_Paratrooper_Squadleader_Winter     |
 GLT_Paratrooper_Teamleader_Winter      |
+GLT_Pilot_Winter                       |
 GLT_Rifleman_Winter                    |
 GLT_Rifleman_AA_Winter                 |
 GLT_Rifleman_AT_Winter                 |
