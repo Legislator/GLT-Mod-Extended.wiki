@@ -29,12 +29,15 @@ cfgVehicles                     |
 -----------                     |
 GLT_Backpack_AA_ChDkz           |
 GLT_Backpack_AT_ChDkz           |
+GLT_Backpack_AT_M_ChDkz         |
 GLT_Backpack_ChDkz              |
 GLT_Backpack_Engineer_ChDkz     |
 GLT_Backpack_Exp_ChDkz          |
 GLT_Backpack_LAT_ChDkz          |
+GLT_Backpack_LAT_M_ChDkz        |
 GLT_Backpack_Medic_ChDkz        |
 GLT_Backpack_MG_ChDkz           |
+GLT_Backpack_MG_M_ChDkz         |
 
 Backpacks GLT KSK Winter
 ------------------------
