@@ -1,6 +1,7 @@
 1.  [Soldiers CDF] (#soldiers-cdf)
 2.  [Soldiers ChDkz] (#soldiers-chdkz)
-3.  [Soldier GLT Winter] (#soldiers-glt-winter)
+3.  [Soldiers ChDkz Modern] (#soldiers-chdkz-modern)
+4.  [Soldier GLT Winter] (#soldiers-glt-winter)
 
 Soldiers CDF
 ------------
@@ -34,6 +35,7 @@ GLT_Spotter_CDF                     |
 GLT_Squadleader_CDF                 |
 GLT_Teamleader_CDF                  |
 
+
 Soldiers ChDkz
 -----------------
 Path to File: \glt_units_men_chdkz\
@@ -63,6 +65,37 @@ GLT_Sniper_Chdkz                    |
 GLT_Spotter_Chdkz                   |
 GLT_Squadleader_Chdkz               |
 GLT_Teamleader_Chdkz                |
+
+
+Soldiers ChDkz Modern
+---------------------
+Path to File: \glt_units_men_chdkz\
+
+cfgVehicles                         |                 
+-----------                         |
+GLT_Ammobearer_M_Chdkz                |
+GLT_Autorifleman_M_Chdkz              |
+GLT_Crew_M_ChDkz
+GLT_Engineer_M_Chdkz                  |
+GLT_Grenadier_M_Chdkz                 |
+GLT_Heavy_MG_M_Chdkz                  |
+GLT_Helipilot_M_Chdkz                 |
+GLT_Marksman_M_Chdkz                  |
+GLT_Medic_M_Chdkz                     |
+GLT_Officer_M_ChDkz                   |
+GLT_Rifleman_AA_M_Chdkz               |
+GLT_Rifleman_AT_M_Chdkz               |
+GLT_Rifleman_Exp_M_Chdkz              |
+GLT_Rifleman_LAT_M_Chdkz              |
+GLT_Rifleman_Light_M_Chdkz            |
+GLT_Rifleman1_M_Chdkz                 |
+GLT_Rifleman2_M_Chdkz                 |
+GLT_Rifleman3_M_Chdkz                 |
+GLT_Sniper_M_Chdkz                    |
+GLT_Spotter_M_Chdkz                   |
+GLT_Squadleader_M_Chdkz               |
+GLT_Teamleader_M_Chdkz                |
+
 
 Soldiers GLT Winter
 -------------------
