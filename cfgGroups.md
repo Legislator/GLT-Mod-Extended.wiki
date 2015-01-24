@@ -29,12 +29,19 @@ West   | GLT_W             | Support       | GLT_Support_MG_W
 Side   | Faction           | main group    | group  
 ----   | -------           | ----------    | -----
 East   | Chdkz             | Infantry      | GLT_Chdkz_InfSentry
+East   | Chdkz             | Infantry      | GLT_Chdkz_InfSentry_M
 East   | Chdkz             | Infantry      | GLT_Chdkz_InfSquad
+East   | Chdkz             | Infantry      | GLT_Chdkz_InfSquad_M
 East   | Chdkz             | Infantry      | GLT_Chdkz_InfTeam_AA
+East   | Chdkz             | Infantry      | GLT_Chdkz_InfTeam_AA_M
 East   | Chdkz             | Infantry      | GLT_Chdkz_InfTeam_AT
+East   | Chdkz             | Infantry      | GLT_Chdkz_InfTeam_AT_M
 East   | Chdkz             | Infantry      | GLT_Chdkz_InfSquad_Weapons
+East   | Chdkz             | Infantry      | GLT_Chdkz_InfSquad_Weapons_M
 East   | Chdkz             | Infantry      | GLT_Chdkz_InfTeam
+East   | Chdkz             | Infantry      | GLT_Chdkz_InfTeam_M
 East   | Chdkz             | Infantry      | GLT_Chdkz_SniperTeam
+East   | Chdkz             | Infantry      | GLT_Chdkz_SniperTeam_M
 East   | Chdkz             | Motorized     | GLT_Chdkz_MotInf_AA
 East   | Chdkz             | Motorized     | GLT_Chdkz_MotInf_AT
 East   | Chdkz             | Motorized     | GLT_Chdkz_MotInf_GMGTeam
