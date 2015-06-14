@@ -22,7 +22,7 @@ Green       | 8b8a73
 Brown       | 65563f
 Dark Brown  | 363023
 
-Multi Camo Brushes Size 900px (for 2096x2096 px)
+Multi Camo Brushes Size 900px (for 2048x2048 px)
 
 Vehicles Flecktarn Winter
 -------------------------
