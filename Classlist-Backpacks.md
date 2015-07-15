@@ -11,6 +11,7 @@ cfgVehicles                     |
 GLT_Assaultpack_CDF             |
 GLT_Assaultpack_Empty_CDF       |
 GLT_Assaultpack_Exp_CDF         |
+GLT_Bergen_CDF                  |
 GLT_Carryall_CDF                |
 GLT_Fieldpack_CDF               |
 GLT_Fieldpack_Medic_CDF         |
