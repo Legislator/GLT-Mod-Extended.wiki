@@ -49,3 +49,5 @@ East   | Chdkz             | Motorized     | GLT_Chdkz_MotInf_MGTeam
 East   | Chdkz             | Motorized     | GLT_Chdkz_MotInf_Team
 East   | Chdkz             | Motorized     | GLT_Chdkz_MotInf_Truck
 East   | Chdkz             | Motorized     | GLT_Chdkz_MotInf_Truck_Open
+East   | MEA               | Motorized     | GLT_MEA_MotInf_Team
+East   | MEA               | Motorized     | GLT_MEA_MotInf_Truck
