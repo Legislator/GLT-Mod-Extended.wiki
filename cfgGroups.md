@@ -25,6 +25,7 @@ West   | GLT_W             | Support       | GLT_Support_CLS_W
 West   | GLT_W             | Support       | GLT_Support_ENG_W
 West   | GLT_W             | Support       | GLT_Support_EOD_W
 West   | GLT_W             | Support       | GLT_Support_MG_W
+West   | GLT_W             | Armored       | GLT_TankPlatoon_W
 
 Side   | Faction           | main group    | group  
 ----   | -------           | ----------    | -----
